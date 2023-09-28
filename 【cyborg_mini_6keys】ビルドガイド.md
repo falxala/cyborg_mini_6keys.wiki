@@ -77,8 +77,8 @@ RP2040を袋から取り出し、TYPE-CケーブルでPCと接続します。
 ***
 
 4. ロータリーエンコーダをナットで基板に固定します（３本足が上となります）。  
-<img src="" width="50%" />  
 このままでは足がボトムプレートに干渉するため足をペンチで折ります。また、足が浮いている状態のため電子ワイヤで足を延長し接続します。 
+<img src="https://raw.githubusercontent.com/falxala/cyborg_mini_6keys/main/images/IMG_5899.jpeg" width="50%" />  
 
 ***
 
@@ -88,6 +88,8 @@ RP2040を袋から取り出し、TYPE-CケーブルでPCと接続します。
 
 印字を目印に5V同士、GND同士、Din-8番ピン間を接続してください。  
 **（5VとGNDを間違えると故障しますので注意してください。）**  
+<img src="https://raw.githubusercontent.com/falxala/cyborg_mini_6keys/main/images/IMG_5900.jpeg" width="50%" />   
+
 この状態でUSBケーブルでPCと接続し、LEDが光れば正しく接続されています。ハンダ付け完了です。  
   
 ### STEP 3 組み立て  
