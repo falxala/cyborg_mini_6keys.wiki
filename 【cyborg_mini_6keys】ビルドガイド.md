@@ -22,7 +22,14 @@
 * WS2812Bテープ*1
 * 510Ω抵抗*1
 * 電子ワイヤ*4本以上
-* シリコンゴム足*4
+* シリコンゴム足*4  
+
+<img src="https://raw.githubusercontent.com/falxala/cyborg_mini_6keys/main/images/IMG_5897.jpeg" width="50%" />  
+
+> 左上　ミドルプレート  
+> 右上　トッププレート  
+> 左下　ボトムプレート  
+> 右下　フレーム  
   
 **必要な機材**
 * PC
@@ -46,6 +53,9 @@
 RP2040を袋から取り出し、TYPE-CケーブルでPCと接続します。  
 ”RPI-RP2”という名前のドライブが追加されますので、ダウンロードした.UF2ファイルをドラッグアンドドロップでコピーします。  
 (RPI-RP2が表示されない場合はRP2040のBOOTスイッチを押したまま再接続します。)  
+
+<img src="https://raw.githubusercontent.com/falxala/cyborg_mini_6keys/main/images/RPI.jpg" width="50%" />
+
 接続が解除され、内蔵LEDが青緑色に点灯したら書き込み成功です。次の手順へ進んでください。  
   
 ### STEP 2 ハンダ付け  
