@@ -1,1 +1,4 @@
-Welcome to the cyborg_mini_6keys wiki!
+**本ページはcyborg_mini_6keys購入者向けの組み立てガイドです。**
+**この度は本キットをご購入いただきありがとうございます。**
+
+
