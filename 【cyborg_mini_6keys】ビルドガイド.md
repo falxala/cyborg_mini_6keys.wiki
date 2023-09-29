@@ -49,7 +49,8 @@
   
 ### STEP 1　ファームウェア書き込み
 下記リンクよりファームウェアをダウンロードし分かりやすい場所に保存してください。  
-<p><a href="https://github.com/falxala/cyborg_mini_6keys/raw/main/firmware/build/rp2040.rp2040.rpipico/cyborg_rp2040zero_mini_6key.ino.uf2" download="cyborg_rp2040zero_mini_6key.uf2">ファームウェアをダウンロード</a></p>
+<p><a href="https://github.com/falxala/cyborg_mini_6keys/raw/main/firmware/build/rp2040.rp2040.rpipico/cyborg_rp2040zero_mini_6key.ino.uf2" download="cyborg_rp2040zero_mini_6key.uf2">ファームウェアをダウンロード</a></p>  
+
 RP2040を袋から取り出し、TYPE-CケーブルでPCと接続します。  
 ”RPI-RP2”という名前のドライブが追加されますので、ダウンロードした.uf2ファイルをドラッグアンドドロップでコピーします。  
 (RPI-RP2が表示されない場合はRP2040のBOOTスイッチを押したまま再接続します。)  
