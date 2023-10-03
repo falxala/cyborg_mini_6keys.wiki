@@ -102,6 +102,9 @@ RP2040を袋から取り出し、TYPE-CケーブルでPCと接続します。
   
 以上で完成です。お疲れ様でした！
   
+基本機能は以下のページを  
+[基本機能](https://github.com/falxala/cyborg_mini_6keys/wiki/Functions)  
+  
 キーのリマップについては以下のページをご参照ください。  
 [キーのリマップ方法](https://github.com/falxala/cyborg_mini_6keys/wiki/Remap)
 
