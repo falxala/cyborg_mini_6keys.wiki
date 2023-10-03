@@ -17,3 +17,7 @@
    > レイヤー6 : 紫  
   
 5. Perpetuationボタンを押して完了です。
+  
+  
+### 初期割当  
+<img src="https://raw.githubusercontent.com/falxala/cyborg_mini_6keys/main/images/key_allocation.jpeg" width="80%" />  
