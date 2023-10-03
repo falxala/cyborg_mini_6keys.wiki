@@ -4,7 +4,7 @@
 2. Chrome、Edge、Opera、いずれかのブラウザから下記URLにアクセスします。  
   （アドレスバーを選択し、デバイスのノブを3秒長押しすることでも入力できます）  
   
-   <p><a href="https://cyborg-kb.netlify.app/" target="_blank">https://cyborg-kb.netlify.app/</a></p>
+   [https://cyborg-kb.netlify.app/](https://cyborg-kb.netlify.app/)
   
 3. Connectボタンを押してデバイスと接続します　　
   
