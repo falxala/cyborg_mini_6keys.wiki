@@ -85,7 +85,7 @@ RP2040を袋から取り出し、TYPE-CケーブルでPCと接続します。
 
 5. WS2812Bテープにワイヤをハンダ付けし、フレームに貼り付けます。**（テープには方向があります！矢印の方向に信号が流れます。）**  
 +5Vは赤色、Dinは緑、GNDは黒色のように色分けすると分かりやすいです。  
-<img src="https://raw.githubusercontent.com/falxala/cyborg_mini_6keys/main/images/IMG_5884.jpeg" width="50%" />  
+<img src="https://raw.githubusercontent.com/falxala/cyborg_mini_6keys/main/images/IMG_5884.jpeg" width="70%" />  
     
   
 印字を目印に5V同士、GND同士、Din-8番ピン間を接続してください。  
